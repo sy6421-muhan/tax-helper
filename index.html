@@ -227,6 +227,39 @@ ul,ol{padding:0;list-style:none}
   padding:6px 11px;border-radius:999px;
 }
 .eyebrow .dot{width:5px;height:5px;border-radius:50%;background:var(--teal)}
+/* 최종 업데이트 배지 · 확인 안내 */
+.updated-badge{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--teal);color:#fff;border-radius:999px;
+  padding:6px 13px 6px 11px;
+  font-size:11.5px;font-weight:600;letter-spacing:.01em;
+  box-shadow:0 10px 20px -16px rgba(13,107,92,.95);
+}
+.updated-badge svg{width:13px;height:13px;flex-shrink:0;opacity:.85}
+.updated-badge b{font-family:var(--font-mono);font-weight:700;letter-spacing:.01em}
+.updated-badge + .eyebrow{margin-top:10px}
+.hero-note{
+  display:flex;gap:8px;align-items:flex-start;
+  margin-top:20px;max-width:35em;padding:11px 14px;
+  background:var(--paper-2);border:1px solid var(--line-2);border-left:3px solid var(--gold);
+  border-radius:10px;
+  font-size:12.5px;line-height:1.72;color:var(--ink-soft);
+}
+.hero-note b{color:var(--ink);font-weight:700}
+.update-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;
+  margin-bottom:14px;padding:11px 15px;
+  background:var(--teal-soft);border:1px solid var(--teal-line);border-radius:11px;
+  font-size:12.5px;line-height:1.6;color:var(--ink-soft);
+}
+.update-bar .ub-date{
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  font-family:var(--font-mono);font-size:11.5px;letter-spacing:.02em;color:var(--teal-dark);
+}
+.update-bar .ub-date svg{width:13px;height:13px}
+.update-bar .ub-date b{font-weight:700}
+.update-bar .ub-sep{width:1px;height:12px;background:var(--teal-line)}
+.update-bar b{color:var(--ink)}
 .hero h1{
   margin-top:20px;
   font-size:clamp(2.05rem,5.6vw,3.55rem);
@@ -855,7 +888,11 @@ details.assume li::before{content:"";position:absolute;left:0;top:.62em;width:3p
 <section class="hero">
   <div class="wrap hero-in">
     <div>
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>2026년 귀속 · 12월 17일 기준 · 2027년 지원사업 확정 반영</p>
+      <p class="updated-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+        <span>최종 업데이트</span><b>2026.12.17</b>
+      </p>
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>2026년 귀속 · 2027년 지원사업 확정 반영</p>
       <h1>세금은 줄이고,<br><em>지원금은 놓치지 않게.</em></h1>
       <p class="hero-lede">
         연 매출과 납입액만 넣으면 <strong>종합소득세 절세액</strong>을 바로 계산합니다.
@@ -872,6 +909,10 @@ details.assume li::before{content:"";position:absolute;left:0;top:.62em;width:3p
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </a>
       </div>
+      <p class="hero-note">
+        <span aria-hidden="true">※</span>
+        <span>본 포털의 세율·지원금 정보는 <b>참고용</b>입니다. 세부 자격·금액·마감일 등 중요 사항은 신청·신고 전 <b>홈택스 · 소상공인24 · 공식 공고문 원문</b>에서 본인이 직접 한 번 더 확인·검토하시기 바랍니다.</span>
+      </p>
       <dl class="hero-stats">
         <div>
           <dt>노란우산</dt>
@@ -1543,6 +1584,14 @@ details.assume li::before{content:"";position:absolute;left:0;top:.62em;width:3p
 
     <!-- 탭 3 -->
     <div class="tabpanel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
+      <div class="update-bar">
+        <span class="ub-date">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+          <b>최종 업데이트 2026.12.17</b>
+        </span>
+        <span class="ub-sep" aria-hidden="true"></span>
+        <span>중요 사항(자격·금액·마감일)은 각 공고 원문에서 직접 한 번 더 확인해 주세요.</span>
+      </div>
       <div class="policy-grid">
         <article class="policy is-urgent">
           <div class="policy-head"><h4>2026 소상공인 경영안정 바우처</h4><span class="when hot">12/31 18시 마감</span></div>
