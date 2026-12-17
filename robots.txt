@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sy6421-muhan.github.io/tax-helper/sitemap.xml
