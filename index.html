@@ -850,10 +850,36 @@ details.assume li::before{content:"";position:absolute;left:0;top:.62em;width:3p
   body{background:#fff}
   .panel,.hub-card,.acc,.check-item{box-shadow:none;break-inside:avoid}
 }
+
+/* ===== 도구 연결바 (징검다리) ===== */
+.tb{background:#111a26;border-bottom:1px solid rgba(255,255,255,.08)}
+.tb-in{display:flex;align-items:center;gap:6px;max-width:1160px;margin-inline:auto;padding:9px 16px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tb-in::-webkit-scrollbar{display:none}
+.tb-lab{flex:none;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8fa0b3;padding-right:4px}
+.tb a,.tb .tb-soon{flex:none;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;border:1px solid transparent;text-decoration:none}
+.tb a{color:#dbe3ea}
+.tb a:hover{background:rgba(255,255,255,.09);color:#fff}
+.tb a.tb-cur{background:#e8f2ee;color:#084c42;border-color:#bfd9d1}
+.tb a.tb-cur:hover{background:#fff;color:#084c42}
+.tb .tb-soon{color:#7d8da0;border:1px dashed rgba(255,255,255,.22);cursor:default}
+.tb .tb-soon b{font-size:9px;font-weight:600;letter-spacing:.06em;color:#8fa0b3;background:rgba(255,255,255,.07);padding:1px 5px;border-radius:4px;white-space:nowrap}
+@media print{.tb{display:none !important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#simulator">본문으로 바로 가기</a>
+
+<!-- ===== 도구 연결바 (징검다리) ===== -->
+<nav class="tb" aria-label="도구 연결바">
+  <div class="tb-in">
+    <span class="tb-lab">도구</span>
+    <a class="tb-cur" href="https://sy6421-muhan.github.io/tax-helper/" aria-current="page">절세나침반</a>
+    <a href="https://sy6421-muhan.github.io/tax-leak-test/">세금 새는 구멍 테스트</a>
+    <span class="tb-soon">경비처리 신호통<b>준비 중</b></span>
+    <span class="tb-soon">공짜 돈 빙고<b>준비 중</b></span>
+    <span class="tb-soon">고정비 다이어트<b>준비 중</b></span>
+  </div>
+</nav>
 
 <!-- ================= 헤더 ================= -->
 <header class="site-header">
