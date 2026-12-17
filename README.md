@@ -11,18 +11,22 @@
 
 ## 배포
 
-정적 호스팅에 폴더째 올리면 끝입니다.
+**운영 중**: https://sy6421-muhan.github.io/tax-helper/ (GitHub Pages, `main` 브랜치 루트 · push하면 자동 재배포)
+
+다른 정적 호스팅에 올릴 때:
 
 - **Vercel**: New Project → 이 폴더를 업로드하거나 Git 저장소 연결 → Framework `Other`, Output `.`
 - **Cloudflare Pages**: Direct Upload → 폴더 선택
-- **GitHub Pages**: 저장소에 `index.html`·`og-cover.png`를 올리고 Settings → Pages → Branch 지정
 - **Netlify**: Drag & Drop 배포
 
-### 배포 후 바꿀 것
+### 배포 시 확인된 값 (이미 적용됨)
 
-1. `<link rel="canonical" href="./">` → 실제 주소
-2. `<!-- 배포 후 실제 주소로 바꿔 주세요 -->` 위치의 `og:url`
-3. `og:image`·`twitter:image`를 절대 주소(`https://도메인/og-cover.png`)로 — 일부 SNS는 상대 경로를 읽지 않습니다
+1. `<link rel="canonical">` → `https://sy6421-muhan.github.io/tax-helper/`
+2. `og:url` → 같은 주소
+3. `og:image`·`twitter:image` → `https://sy6421-muhan.github.io/tax-helper/og-cover.png` 절대 주소
+4. `.nojekyll` — Jekyll 처리 없이 파일을 그대로 서빙
+
+> 다른 도메인으로 옮기면 위 3개 주소만 그 도메인으로 바꾸면 됩니다.
 
 ## 계산 기준 (2026-12-17 확인)
 
